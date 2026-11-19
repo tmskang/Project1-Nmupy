@@ -1,0 +1,42 @@
+# 本机编辑器设置
+.vscode/
+.idea/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter 自动检查点（保留 .ipynb 笔记本）
+.ipynb_checkpoints/
+
+# 测试与代码检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地环境变量（保留可共享的配置示例）
+.env
+.env.*
+!.env.example
+!.env.template
+
+# 课程提供的模型参数和参考数组，使用时从原始课程资料补齐
+/project1-numpy-student/weights/image_encoder.npz
+/project1-numpy-student/assets/reference_outputs.npz
+/project1-numpy-student/assets/
+/project1-numpy-student/lecture-demos/
+/project1-numpy-student/practice/
+
+# run.py 生成的结果，约定命名为 output_tokens.npz、my_tokens.npz 等
+*_tokens.npz
+
+# Windows / macOS 自动生成的文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+#无关项目的文件
+/question/
+/exercise1/
